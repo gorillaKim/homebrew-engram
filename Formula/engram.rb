@@ -6,7 +6,7 @@ class Engram < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/gorillaKim/engram/releases/download/v0.1.0/engram-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "adf2949976147ba716ba16b32020e928223d2b0da36821cbe8b9a0034f827c21"
+      sha256 "c9d0507c30b2f599d2dc5f798a209866f370b78008130065e6ab669c67da6384"
     else
       url "https://github.com/gorillaKim/engram/releases/download/v0.1.0/engram-0.1.0-x86_64-apple-darwin.tar.gz"
       sha256 "b82f8653bc64ed5fac7973cb02e7c8edfc3a302fdcc2c06be4adf84364ab025f"
